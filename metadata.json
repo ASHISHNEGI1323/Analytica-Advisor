@@ -1,0 +1,6 @@
+{
+  "name": "Analytica Advisor",
+  "description": "AI-powered data analytics advisor that profiles CSV and Excel datasets and dynamically recommends machine learning algorithms, statistical techniques, preprocessing steps, and business insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
